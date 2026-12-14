@@ -1,5 +1,8 @@
 # Roadmap
 
+This project is released under the [Unlicense](https://unlicense.org).
+
+
 This roadmap tracks remaining work for CBOR-tools after the initial Go rewrite.
 
 ## Stage 1: Developer experience (done)
