@@ -1,9 +1,19 @@
 name: Dependency Review
+
 on:
-  workflow_dispatch: null
+  workflow_dispatch:
+    inputs:
+      base_ref:
+        description: 'Base branch (e.g. main)'
+        required: true
+      head_ref:
+        description: 'Head branch (e.g. the Dependabot PR branch)'
+        required: true
+
 permissions:
   contents: read
   pull-requests: write
+
 jobs:
   review:
     runs-on: ubuntu-latest
